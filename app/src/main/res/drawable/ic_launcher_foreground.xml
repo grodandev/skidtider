@@ -1,13 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Två gamla träskidor med uppböjda spetsar och läderbindning. Storleken är anpassad så att skidorna når nästan ut till kanten av den runda ikonen (Android visar bara mitten 72 av 108). -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <!-- Klocka -->
-    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="4"
-        android:pathData="M54,30a18,18 0,1 1,-0.01,0z" />
-    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="4"
-        android:strokeLineCap="round" android:pathData="M54,38v10l7,5" />
-    <!-- Skidor -->
-    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="4"
-        android:strokeLineCap="round" android:pathData="M32,74l44,4M30,80l44,4" />
+    <group android:pivotX="31" android:pivotY="2" android:rotation="-32"
+        android:scaleX="0.95" android:scaleY="0.95"
+        android:translateX="23" android:translateY="52">
+        <group>
+            <path android:fillColor="#C98A44" android:strokeColor="#7A4A1E" android:strokeWidth="0.9" android:strokeLineJoin="round"
+                android:pathData="M0,0 H50 C55,0 58.5,-2.5 61,-8 C61.8,-9.8 64.2,-9.6 63.6,-7.6 C61.5,-0.5 57,4.5 50,4.5 H1.5 C0.5,4.5 0,4 0,3 Z" />
+            <path android:strokeColor="#E7B77A" android:strokeWidth="0.7" android:strokeLineCap="round"
+                android:pathData="M3,2.3 H49 C53,2.3 56,1 58.5,-3" />
+            <path android:fillColor="#9EA4AA" android:pathData="M22.4,-1.4 H29.6 Q30,-1.4 30,-1 V-0.2 Q30,0.2 29.6,0.2 H22.4 Q22,0.2 22,-0.2 V-1 Q22,-1.4 22.4,-1.4 Z" />
+            <path android:strokeColor="#4A2A14" android:strokeWidth="1.8" android:strokeLineCap="round"
+                android:pathData="M22.5,-0.6 C23.5,-6 28.5,-6 29.5,-0.6" />
+        </group>
+        <group android:translateX="-3" android:translateY="9">
+            <path android:fillColor="#C98A44" android:strokeColor="#7A4A1E" android:strokeWidth="0.9" android:strokeLineJoin="round"
+                android:pathData="M0,0 H50 C55,0 58.5,-2.5 61,-8 C61.8,-9.8 64.2,-9.6 63.6,-7.6 C61.5,-0.5 57,4.5 50,4.5 H1.5 C0.5,4.5 0,4 0,3 Z" />
+            <path android:strokeColor="#E7B77A" android:strokeWidth="0.7" android:strokeLineCap="round"
+                android:pathData="M3,2.3 H49 C53,2.3 56,1 58.5,-3" />
+            <path android:fillColor="#9EA4AA" android:pathData="M22.4,-1.4 H29.6 Q30,-1.4 30,-1 V-0.2 Q30,0.2 29.6,0.2 H22.4 Q22,0.2 22,-0.2 V-1 Q22,-1.4 22.4,-1.4 Z" />
+            <path android:strokeColor="#4A2A14" android:strokeWidth="1.8" android:strokeLineCap="round"
+                android:pathData="M22.5,-0.6 C23.5,-6 28.5,-6 29.5,-0.6" />
+        </group>
+    </group>
 </vector>

@@ -3,6 +3,7 @@
 package com.example.skidtider
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
@@ -18,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.rememberLazyListState
@@ -51,6 +53,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontStyle
@@ -119,10 +123,19 @@ fun SkidtiderApp(vm: ScheduleViewModel) {
 
     Column(Modifier.fillMaxSize().background(p.bg)) {
         Column(Modifier.background(p.surface).statusBarsPadding()) {
-            Text(
-                "Skidtider", color = p.fg, fontSize = 24.sp, fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(start = 16.dp, top = 12.dp, end = 16.dp, bottom = 4.dp),
-            )
+            val titleSize = 24.sp
+            Row(
+                Modifier.padding(start = 16.dp, top = 12.dp, end = 16.dp, bottom = 4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                // Skidikonen är lika hög som rubrikens text.
+                Image(
+                    painterResource(R.drawable.ic_skis), contentDescription = null,
+                    modifier = Modifier.size(with(LocalDensity.current) { titleSize.toDp() }),
+                )
+                Spacer(Modifier.width(8.dp))
+                Text("Skidtider", color = p.fg, fontSize = titleSize, fontWeight = FontWeight.Bold)
+            }
             PrimaryTabRow(
                 selectedTabIndex = pager.currentPage,
                 containerColor = p.surface,
