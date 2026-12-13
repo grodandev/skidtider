@@ -1,0 +1,1417 @@
+{
+ "version": 1,
+ "updated": "2026-11-28T12:00:00+01:00",
+ "timezone": "Europe/Stockholm",
+ "sports": {
+  "biathlon": {
+   "title": "Skidskytte",
+   "subtitle": "IBU-världscupen 2026/27 och VM i Otepää",
+   "liveMinutes": 120,
+   "info": "Alla tider är svensk tid. Starttiderna kan ändras, särskilt nära tävlingsdagen.",
+   "sources": [
+    "biathlonworld.com/calendar",
+    "biathlonresults.com"
+   ],
+   "phases": [
+    {
+     "title": "Trimester 1",
+     "stops": [
+      {
+       "place": "Kontiolahti",
+       "nation": "FIN",
+       "races": [
+        {
+         "date": "2026-11-26",
+         "name": "20 km distans",
+         "group": "M",
+         "times": [
+          {
+           "time": "16:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-27",
+         "name": "15 km distans",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-28",
+         "name": "Singelmixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "13:10"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-28",
+         "name": "Mixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "15:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-29",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "13:00"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-29",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:15"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Hochfilzen",
+       "nation": "AUT",
+       "races": [
+        {
+         "date": "2026-12-04",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "11:25"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-04",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-05",
+         "name": "10 km jaktstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "12:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-05",
+         "name": "12,5 km jaktstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:30"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-06",
+         "name": "4×6 km stafett",
+         "group": "W",
+         "times": [
+          {
+           "time": "11:30"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-06",
+         "name": "4×7,5 km stafett",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Le Grand-Bornand",
+       "nation": "FRA",
+       "races": [
+        {
+         "date": "2026-12-10",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-11",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-12",
+         "name": "10 km jaktstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "12:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-12",
+         "name": "12,5 km jaktstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:45"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-13",
+         "name": "12,5 km masstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "12:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-13",
+         "name": "15 km masstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:45"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      }
+     ]
+    },
+    {
+     "title": "Trimester 2",
+     "stops": [
+      {
+       "place": "Pokljuka",
+       "nation": "SLO",
+       "races": [
+        {
+         "date": "2027-01-02",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "11:25"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-02",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-03",
+         "name": "4×7,5 km stafett",
+         "group": "M",
+         "times": [
+          {
+           "time": "11:35"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-03",
+         "name": "4×6 km stafett",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Ruhpolding",
+       "nation": "GER",
+       "races": [
+        {
+         "date": "2027-01-06",
+         "name": "4×6 km stafett",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-07",
+         "name": "4×7,5 km stafett",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-08",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-09",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-10",
+         "name": "10 km jaktstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "12:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-10",
+         "name": "12,5 km jaktstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:45"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Antholz-Anterselva",
+       "nation": "ITA",
+       "races": [
+        {
+         "date": "2027-01-14",
+         "name": "20 km distans",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-15",
+         "name": "15 km distans",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-16",
+         "name": "Singelmixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "11:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-16",
+         "name": "Mixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "14:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-17",
+         "name": "15 km masstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "12:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-17",
+         "name": "12,5 km masstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "15:00"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Nové Město na Moravě",
+       "nation": "CZE",
+       "races": [
+        {
+         "date": "2027-01-21",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-22",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "16:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-23",
+         "name": "12,5 km masstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-23",
+         "name": "4×7,5 km stafett",
+         "group": "M",
+         "times": [
+          {
+           "time": "17:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-24",
+         "name": "4×6 km stafett",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:35"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-24",
+         "name": "15 km masstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "17:10"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      }
+     ]
+    },
+    {
+     "title": "VM",
+     "stops": [
+      {
+       "place": "Otepää",
+       "nation": "EST",
+       "champs": true,
+       "tag": "VM",
+       "races": [
+        {
+         "date": "2027-02-10",
+         "name": "Mixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "16:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-12",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "16:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-13",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "17:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-14",
+         "name": "12,5 km jaktstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "16:05"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-14",
+         "name": "10 km jaktstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "18:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-16",
+         "name": "Singelmixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "17:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-17",
+         "name": "20 km distans",
+         "group": "M",
+         "times": [
+          {
+           "time": "17:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-18",
+         "name": "15 km distans",
+         "group": "W",
+         "times": [
+          {
+           "time": "17:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-19",
+         "name": "4×7,5 km stafett",
+         "group": "M",
+         "times": [
+          {
+           "time": "17:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-20",
+         "name": "4×6 km stafett",
+         "group": "W",
+         "times": [
+          {
+           "time": "17:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-21",
+         "name": "15 km masstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "15:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-21",
+         "name": "12,5 km masstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "18:10"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      }
+     ]
+    },
+    {
+     "title": "Trimester 3",
+     "stops": [
+      {
+       "place": "Oberhof",
+       "nation": "GER",
+       "races": [
+        {
+         "date": "2027-03-04",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-05",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-06",
+         "name": "12,5 km jaktstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "13:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-06",
+         "name": "10 km jaktstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-07",
+         "name": "4×7,5 km stafett",
+         "group": "M",
+         "times": [
+          {
+           "time": "12:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-07",
+         "name": "4×6 km stafett",
+         "group": "W",
+         "times": [
+          {
+           "time": "15:50"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Östersund",
+       "nation": "SWE",
+       "races": [
+        {
+         "date": "2027-03-11",
+         "name": "15 km distans",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-12",
+         "name": "20 km distans",
+         "group": "M",
+         "times": [
+          {
+           "time": "16:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-13",
+         "name": "Singelmixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "14:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-13",
+         "name": "Mixstafett",
+         "group": "X",
+         "times": [
+          {
+           "time": "17:10"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-14",
+         "name": "12,5 km masstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "14:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-14",
+         "name": "15 km masstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "17:10"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      },
+      {
+       "place": "Oslo Holmenkollen",
+       "nation": "NOR",
+       "tag": "Final",
+       "races": [
+        {
+         "date": "2027-03-18",
+         "name": "10 km sprint",
+         "group": "M",
+         "times": [
+          {
+           "time": "16:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-19",
+         "name": "7,5 km sprint",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-20",
+         "name": "12,5 km jaktstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "14:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-20",
+         "name": "10 km jaktstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "17:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-21",
+         "name": "15 km masstart",
+         "group": "M",
+         "times": [
+          {
+           "time": "13:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-21",
+         "name": "12,5 km masstart",
+         "group": "W",
+         "times": [
+          {
+           "time": "16:00"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT, SVT Play"
+      }
+     ]
+    }
+   ]
+  },
+  "crosscountry": {
+   "title": "Längdskidor",
+   "subtitle": "FIS-världscupen 2026/27, från Ruka till finalen i Ulricehamn",
+   "liveMinutes": 120,
+   "info": "Alla tider är svensk tid. Dam och Herr är de två starterna i ett distanslopp, Kval. och Finaler är sprintens kvalificering och finalstart. FIS kan flytta tider nära tävlingsdagen.",
+   "sources": [
+    "fis-ski.com",
+    "snow-online.com"
+   ],
+   "phases": [
+    {
+     "title": "Före jul",
+     "stops": [
+      {
+       "place": "Ruka",
+       "nation": "FIN",
+       "races": [
+        {
+         "date": "2026-11-27",
+         "name": "10 km intervallstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "W",
+           "time": "10:30"
+          },
+          {
+           "label": "M",
+           "time": "13:00"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-28",
+         "name": "Sprint",
+         "tech": "C",
+         "times": [
+          {
+           "label": "Q",
+           "time": "08:45"
+          },
+          {
+           "label": "F",
+           "time": "11:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-11-29",
+         "name": "20 km masstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "M",
+           "time": "10:00"
+          },
+          {
+           "label": "W",
+           "time": "11:55"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Trondheim",
+       "nation": "NOR",
+       "races": [
+        {
+         "date": "2026-12-04",
+         "name": "10 km intervallstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "W",
+           "time": "09:30"
+          },
+          {
+           "label": "M",
+           "time": "12:15"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-05",
+         "name": "Sprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "10:15"
+          },
+          {
+           "label": "F",
+           "time": "12:45"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-06",
+         "name": "20 km skiathlon",
+         "tech": "X",
+         "times": [
+          {
+           "label": "M",
+           "time": "10:30"
+          },
+          {
+           "label": "W",
+           "time": "12:30"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Davos",
+       "nation": "SUI",
+       "races": [
+        {
+         "date": "2026-12-11",
+         "name": "Lagsprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "16:00"
+          },
+          {
+           "label": "F",
+           "time": "18:00"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-12",
+         "name": "Sprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "14:30"
+          },
+          {
+           "label": "F",
+           "time": "17:00"
+          }
+         ]
+        },
+        {
+         "date": "2026-12-13",
+         "name": "5 km masstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "M",
+           "time": "11:00"
+          },
+          {
+           "label": "W",
+           "time": "14:00"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      }
+     ]
+    },
+    {
+     "title": "Tour de Ski",
+     "stops": [
+      {
+       "place": "Les Rousses",
+       "nation": "FRA",
+       "tag": "Tour de Ski",
+       "races": [
+        {
+         "date": "2027-01-01",
+         "name": "Sprint",
+         "tech": "C",
+         "times": [
+          {
+           "label": "Q",
+           "time": "11:45"
+          },
+          {
+           "label": "F",
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-02",
+         "name": "20 km masstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "W",
+           "time": "10:15"
+          },
+          {
+           "label": "M",
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-03",
+         "name": "15 km jaktstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "W",
+           "time": "13:15"
+          },
+          {
+           "label": "M",
+           "time": "15:30"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay, TV6"
+      },
+      {
+       "place": "Oberstdorf",
+       "nation": "GER",
+       "tag": "Tour de Ski",
+       "races": [
+        {
+         "date": "2027-01-05",
+         "name": "15 km masstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "M",
+           "time": "13:15"
+          },
+          {
+           "label": "W",
+           "time": "15:40"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-06",
+         "name": "5 km masstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "W",
+           "time": "13:00"
+          },
+          {
+           "label": "M",
+           "time": "15:30"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay, TV6"
+      },
+      {
+       "place": "Val di Fiemme",
+       "nation": "ITA",
+       "tag": "Tour de Ski",
+       "races": [
+        {
+         "date": "2027-01-08",
+         "name": "15 km skiathlon",
+         "tech": "X",
+         "times": [
+          {
+           "label": "W",
+           "time": "13:00"
+          },
+          {
+           "label": "M",
+           "time": "15:30"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-09",
+         "name": "Sprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "12:30"
+          },
+          {
+           "label": "F",
+           "time": "15:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-10",
+         "name": "Final Climb, 10 km masstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "M",
+           "time": "12:35"
+          },
+          {
+           "label": "W",
+           "time": "15:40"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay, TV6"
+      }
+     ]
+    },
+    {
+     "title": "Vägen mot Falun",
+     "stops": [
+      {
+       "place": "Engadin",
+       "nation": "SUI",
+       "races": [
+        {
+         "date": "2027-01-22",
+         "name": "Mixstafett 4 × 5 km",
+         "tech": "X",
+         "times": [
+          {
+           "time": "15:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-23",
+         "name": "Sprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "12:45"
+          },
+          {
+           "label": "F",
+           "time": "15:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-24",
+         "name": "20 km masstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "M",
+           "time": "11:30"
+          },
+          {
+           "label": "W",
+           "time": "14:30"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Toblach",
+       "nation": "ITA",
+       "races": [
+        {
+         "date": "2027-01-29",
+         "name": "10 km intervallstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "M",
+           "time": "13:00"
+          },
+          {
+           "label": "W",
+           "time": "14:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-30",
+         "name": "Sprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "11:45"
+          },
+          {
+           "label": "F",
+           "time": "14:15"
+          }
+         ]
+        },
+        {
+         "date": "2027-01-31",
+         "name": "20 km masstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "M",
+           "time": "10:00"
+          },
+          {
+           "label": "W",
+           "time": "12:00"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Lahti",
+       "nation": "FIN",
+       "races": [
+        {
+         "date": "2027-02-12",
+         "name": "Sprint",
+         "tech": "C",
+         "times": [
+          {
+           "label": "Q",
+           "time": "15:30"
+          },
+          {
+           "label": "F",
+           "time": "18:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-13",
+         "name": "20 km skiathlon",
+         "tech": "X",
+         "times": [
+          {
+           "label": "M",
+           "time": "11:00"
+          },
+          {
+           "label": "W",
+           "time": "14:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-02-14",
+         "name": "10 km intervallstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "W",
+           "time": "12:00"
+          },
+          {
+           "label": "M",
+           "time": "14:40"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Falun",
+       "nation": "SWE",
+       "champs": true,
+       "from": "2027-02-24",
+       "to": "2027-03-07",
+       "info": "VM i Falun · ingår inte i världscupen",
+       "tv": "SVT"
+      }
+     ]
+    },
+    {
+     "title": "Avslutning",
+     "stops": [
+      {
+       "place": "Oslo",
+       "nation": "NOR",
+       "races": [
+        {
+         "date": "2027-03-13",
+         "name": "50 km masstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "M",
+           "time": "10:30"
+          }
+         ],
+         "note": "herrar denna dag, troligen"
+        },
+        {
+         "date": "2027-03-14",
+         "name": "50 km masstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "W",
+           "time": "11:30"
+          }
+         ],
+         "note": "damer denna dag, troligen"
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Drammen",
+       "nation": "NOR",
+       "races": [
+        {
+         "date": "2027-03-16",
+         "name": "Sprint",
+         "tech": "C",
+         "times": [
+          {
+           "label": "Q",
+           "time": "13:45"
+          },
+          {
+           "label": "F",
+           "time": "16:15"
+          }
+         ]
+        }
+       ],
+       "tv": "Viaplay"
+      },
+      {
+       "place": "Ulricehamn",
+       "nation": "SWE",
+       "tag": "Final",
+       "races": [
+        {
+         "date": "2027-03-19",
+         "name": "10 km intervallstart",
+         "tech": "F",
+         "times": [
+          {
+           "label": "M",
+           "time": "11:45"
+          },
+          {
+           "label": "W",
+           "time": "14:00"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-20",
+         "name": "Sprint",
+         "tech": "F",
+         "times": [
+          {
+           "label": "Q",
+           "time": "10:15"
+          },
+          {
+           "label": "F",
+           "time": "12:45"
+          }
+         ]
+        },
+        {
+         "date": "2027-03-21",
+         "name": "20 km masstart",
+         "tech": "C",
+         "times": [
+          {
+           "label": "M",
+           "time": "12:00"
+          },
+          {
+           "label": "W",
+           "time": "14:30"
+          }
+         ]
+        }
+       ],
+       "tv": "SVT"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
