@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-28T12:00:00+01:00",
+ "updated": "2026-12-28T09:48:49+01:00",
  "timezone": "Europe/Stockholm",
  "sports": {
   "biathlon": {
@@ -1016,7 +1016,7 @@
          "times": [
           {
            "label": "W",
-           "time": "10:15"
+           "time": "10:25"
           },
           {
            "label": "M",
@@ -1031,7 +1031,7 @@
          "times": [
           {
            "label": "W",
-           "time": "13:15"
+           "time": "13:20"
           },
           {
            "label": "M",
@@ -1368,11 +1368,11 @@
          "times": [
           {
            "label": "M",
-           "time": "11:45"
+           "time": "11:30"
           },
           {
            "label": "W",
-           "time": "14:00"
+           "time": "13:45"
           }
          ]
         },
