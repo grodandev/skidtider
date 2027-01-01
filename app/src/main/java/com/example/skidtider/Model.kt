@@ -46,6 +46,9 @@ data class Stop(
 
 data class StartTime(val label: String?, val time: LocalTime)
 
+/** Dag och tider före den senaste ändringen ("previous" i filen). */
+data class Previous(val date: LocalDate, val times: List<StartTime>)
+
 data class Race(
     val date: LocalDate,
     val name: String,
@@ -53,6 +56,7 @@ data class Race(
     val tech: String?,
     val times: List<StartTime>,
     val note: String?,
+    val previous: Previous? = null,
 ) {
     fun firstStart(zone: ZoneId): ZonedDateTime = ZonedDateTime.of(date, times.first().time, zone)
     fun lastStart(zone: ZoneId): ZonedDateTime = ZonedDateTime.of(date, times.last().time, zone)
@@ -126,11 +130,16 @@ object ScheduleParser {
         name = o.getString("name"),
         group = o.optStringOrNull("group"),
         tech = o.optStringOrNull("tech"),
-        times = o.getJSONArray("times").objects()
-            .map { StartTime(it.optStringOrNull("label"), LocalTime.parse(it.getString("time"))) }
-            .also { require(it.isNotEmpty()) { "Lopp utan starttid" } },
+        times = times(o).also { require(it.isNotEmpty()) { "Lopp utan starttid" } },
         note = o.optStringOrNull("note"),
+        // Bara en märkning: ett fel här får inte stoppa resten av tiderna.
+        previous = runCatching {
+            o.optJSONObject("previous")?.let { Previous(LocalDate.parse(it.getString("date")), times(it)) }
+        }.getOrNull(),
     )
+
+    private fun times(o: JSONObject) = o.getJSONArray("times").objects()
+        .map { StartTime(it.optStringOrNull("label"), LocalTime.parse(it.getString("time"))) }
 
     private fun JSONObject.optStringOrNull(key: String): String? =
         if (has(key) && !isNull(key)) getString(key).takeIf { it.isNotBlank() } else null

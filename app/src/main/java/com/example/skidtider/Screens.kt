@@ -321,6 +321,7 @@ private fun NextBanner(next: Pair<RaceAt, Status>?, zone: ZoneId, today: LocalDa
                     listOfNotNull("${r.date.weekday()} ${r.date.dayMonth()}", timesPlain(r), r.name, who).joinToString(" · "),
                     color = p.fg, fontSize = 14.sp, maxLines = 2, overflow = TextOverflow.Ellipsis,
                 )
+                changeText(r)?.let { Text("Ändrad tid · $it", color = p.mixed, fontSize = 13.sp, fontWeight = FontWeight.SemiBold) }
                 at.stop.tv?.let { Text("TV: $it", color = p.muted, fontSize = 13.sp) }
             }
             if (next != null) Text("Visa ›", color = color, fontWeight = FontWeight.SemiBold, fontSize = 14.sp)
@@ -330,6 +331,18 @@ private fun NextBanner(next: Pair<RaceAt, Status>?, zone: ZoneId, today: LocalDa
 
 private fun timesPlain(r: Race) =
     r.times.joinToString(", ") { t -> listOfNotNull(t.label?.let { TIME_LABEL[it] }, t.time.toString()).joinToString(" ") }
+
+/** T.ex. "Tidigare Dam 10:15" eller "Tidigare sön 3 jan 11:35". Null om inget har ändrats. */
+private fun changeText(r: Race): String? {
+    val prev = r.previous ?: return null
+    val moved = prev.date != r.date
+    val times = if (moved) prev.times else prev.times.filter { it !in r.times }
+    if (!moved && times.isEmpty()) return null
+    val day = if (moved) "${prev.date.weekday().lowercase()} ${prev.date.dayMonth()} " else ""
+    return "Tidigare $day" + times.joinToString(", ") { t ->
+        listOfNotNull(t.label?.let { TIME_LABEL[it] }, t.time.toString()).joinToString(" ")
+    }
+}
 
 @Composable
 private fun StopCard(
@@ -399,6 +412,15 @@ private fun RaceRow(kind: Kind, r: Race, status: Status, isNext: Boolean, accent
             )
             Text(r.name, color = p.fg, fontSize = 15.sp)
             r.note?.let { Text(it, color = p.muted, fontSize = 13.sp, fontStyle = FontStyle.Italic) }
+            if (status != Status.DONE) changeText(r)?.let { text ->
+                Text(
+                    buildAnnotatedString {
+                        withStyle(SpanStyle(fontSize = 11.sp, fontWeight = FontWeight.Bold, letterSpacing = 0.8.sp)) { append("ÄNDRAD TID") }
+                        append("  $text")
+                    },
+                    color = p.mixed, fontSize = 13.sp, modifier = Modifier.padding(top = 2.dp),
+                )
+            }
             val badge = when {
                 status == Status.LIVE -> "PÅGÅR NU" to p.live
                 status == Status.TODAY -> "IDAG" to accent

@@ -25,6 +25,8 @@ när något har ändrats.
 - Skidskytte: varje lopp har `group` (`W` damer, `M` herrar, `X` mix) och en starttid.
 - Längdskidor: varje lopp har `tech` (`C` klassisk, `F` fristil, `X` båda) och en
   eller flera starttider med `label` (`W` dam, `M` herr, `Q` kval, `F` final).
+- `previous` (valfritt): `date` och `times` före den senaste ändringen. Appen visar
+  då "Ändrad tid" och den tidigare tiden tills loppet är klart.
 - `tv` per tävlingsort anger kanalen.
 
 ## Bygga
