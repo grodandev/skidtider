@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T09:48:49+01:00",
+ "updated": "2027-01-01T11:48:08+01:00",
  "timezone": "Europe/Stockholm",
  "sports": {
   "biathlon": {
@@ -228,7 +228,7 @@
        "races": [
         {
          "date": "2027-01-02",
-         "name": "10 km sprint",
+         "name": "4×7,5 km stafett",
          "group": "M",
          "times": [
           {
@@ -238,7 +238,7 @@
         },
         {
          "date": "2027-01-02",
-         "name": "7,5 km sprint",
+         "name": "4×6 km stafett",
          "group": "W",
          "times": [
           {
@@ -248,7 +248,7 @@
         },
         {
          "date": "2027-01-03",
-         "name": "4×7,5 km stafett",
+         "name": "10 km sprint",
          "group": "M",
          "times": [
           {
@@ -258,7 +258,7 @@
         },
         {
          "date": "2027-01-03",
-         "name": "4×6 km stafett",
+         "name": "7,5 km sprint",
          "group": "W",
          "times": [
           {
@@ -1001,11 +1001,11 @@
          "times": [
           {
            "label": "Q",
-           "time": "11:45"
+           "time": "08:30"
           },
           {
            "label": "F",
-           "time": "14:15"
+           "time": "10:00"
           }
          ]
         },
